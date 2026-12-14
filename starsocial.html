@@ -16,7 +16,9 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="/css/style.css" />
-    <link rel="preload" as="image" href="/img/social/banner.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="/css/v2-dark.css" />
+    <link rel="stylesheet" href="/css/v2.css" />
+    <link rel="preload" as="image" href="/img/social/banner-v2.webp" fetchpriority="high" />
     <meta property="og:site_name" content="STARTRADER Careers" />
     <meta property="og:title" content="StarSocial · STARTRADER Careers" />
     <meta property="og:description" content="STARTRADER’s corporate social responsibility work — the initiatives, partnerships and communities we support." />
@@ -87,13 +89,13 @@
 .impact-art .mask-wipe {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
 }
 
 .impact-art .frame {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
   box-shadow: var(--sh-lift);
 }
 
@@ -117,7 +119,7 @@
 .impact-art {
   position: relative;
   aspect-ratio: 4 / 3;
-  border-radius: 28px;
+  border-radius: 2px;
   overflow: hidden;
 }
 
@@ -206,10 +208,10 @@
 .csr-shot {
   position: relative;
   height: 260px;
-  width: 380px !important; /* swiper slidesPerView:auto */
+  width: 380px !important; /* swiper slidesPerView: auto */
   flex-shrink: 0;
   overflow: hidden;
-  border-radius: 20px;
+  border-radius: 2px;
   box-shadow: var(--sh-card);
 }
 
@@ -270,7 +272,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 22px;
+  border-radius: 2px;
   transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
 }
 
@@ -351,16 +353,62 @@
   }
 }
     </style>
+    <!-- dark variant of the styles above, active inside .v2-dark sections (generated) -->
+    <style id="v2-dark">
+.v2-dark .social-hero,
+.social-hero.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .social-hero .eyebrow,
+.social-hero.v2-dark .eyebrow {
+  border-color: rgba(255, 255, 255, 0.175);
+}
+.v2-dark .social-hero .btn-ghost,
+.social-hero.v2-dark .btn-ghost {
+  border-color: rgba(255, 255, 255, 0.125);
+  background: rgba(255, 255, 255, 0.042);
+}
+.v2-dark .social-hero .btn-ghost:hover,
+.social-hero.v2-dark .btn-ghost:hover {
+  background: rgba(6, 10, 28, 0.81);
+}
+@media (max-width: 700px) {
+.v2-dark .social-hero .video-hero-scrim,
+.social-hero.v2-dark .video-hero-scrim {
+  background: linear-gradient(to right, rgba(6, 10, 28, 0.855) 0%, rgba(255, 255, 255, 0.057) 55%, rgba(255, 255, 255, 0.035) 100%);
+}
+}
+.v2-dark .impact-pull span,
+.impact-pull.v2-dark span {
+  color: var(--accent);
+}
+.v2-dark .csr-strip::before,
+.csr-strip.v2-dark::before {
+  background: linear-gradient(to right, rgba(6, 10, 28, 0.9), transparent);
+}
+.v2-dark .csr-strip::after,
+.csr-strip.v2-dark::after {
+  background: linear-gradient(to left, rgba(6, 10, 28, 0.9), transparent);
+}
+.v2-dark .initiative-num,
+.initiative-num.v2-dark {
+  color: var(--accent);
+}
+.v2-dark .initiative:hover .initiative-body h3,
+.initiative:hover.v2-dark .initiative-body h3 {
+  color: var(--accent);
+}
+    </style>
   </head>
-  <body>
-<header class="site-header">
+  <body class="v2">
+    <header class="site-header">
       <div class="nav-bar">
         <nav class="nav shell" aria-label="Main">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
 
@@ -374,7 +422,7 @@
           </ul>
 
           <div class="nav-actions">
-            <a class="btn btn-primary nav-cta" href="/starscout.html">Join Us</a>
+            <a class="hx-btn nav-cta" href="/starscout.html">Join Us</a>
             <button
               class="nav-toggle"
               type="button"
@@ -403,53 +451,33 @@
 
     <main>
       <!-- ───────── VIDEO BANNER ───────── -->
-      <section class="video-hero social-hero">
-        <img
-          class="video-hero-poster"
-          src="/img/social/banner.webp"
-          alt="A STARTRADER volunteer cradles a baby during a community care visit"
-          width="2400"
-          height="1256"
-          fetchpriority="high"
-        />
-        <div class="video-hero-scrim"></div>
-
-        <div class="shell video-hero-inner">
-          <div class="video-hero-copy" data-stagger="0.12">
-            <div><span class="eyebrow">STARSOCIAL</span></div>
-            <div>
-              <h1>STARSOCIAL</h1>
-            </div>
-            <div>
-              <p>
-                Our values go beyond numbers and growth. We believe in making a real impact, not just
-                in markets, but in communities. That’s why we give back at every step, aiming to
-                create meaningful change where it matters most.
-              </p>
-            </div>
-            <div>
-              <div class="video-hero-actions">
-                <a class="btn btn-primary btn-hero" href="/starscout.html">
-                  Explore open roles
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </a>
-                <a class="btn btn-hero btn-ghost" href="/starlife.html">Explore STARLIFE</a>
-              </div>
+      <section class="pb">
+        <div class="shell pb-head pb-head--split">
+          <h1 class="pb-title">STARSOCIAL</h1>
+          <div>
+            <p class="pb-sub">Our values go beyond numbers and growth. We believe in making a real impact, not just in markets, but in communities. That’s why we give back at every step, aiming to create meaningful change where it matters most.</p>
+            <div class="pb-actions">
+              <a class="hx-btn hx-btn-solid" href="/starscout.html">
+                Explore open roles
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="hx-btn" href="/starlife.html">
+                Explore STARLIFE
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
             </div>
           </div>
+        </div>
+        <div class="pb-media" data-parallax="60">
+          <img src="/img/social/banner-v2.webp" alt="Volunteers plant young trees together in a city park" width="2400" height="1021" fetchpriority="high" />
         </div>
       </section>
 
       <!-- ───────── OUR IMPACT ───────── -->
-      <section class="about-section sec-tint">
-        <div class="atmos">
-          <span class="atmos-orb atmos-orb-blue" style="right: -12%; top: -8%; height: 540px; width: 540px"></span>
-        </div>
-
-        <div class="shell" style="position: relative">
-          <div class="sec-head">
+      <section class="about-section sec-tint v2-light">
+        <div class="shell impact2">
+          <div class="impact2-copy">
+            <div class="sec-head">
             <div data-aos="fade-up"><span class="eyebrow">OUR IMPACT</span></div>
             <h2 data-aos="fade-up" data-aos-delay="60">Growth Beyond Business</h2>
             <p data-aos="fade-up" data-aos-delay="120">
@@ -458,15 +486,7 @@
               company: with responsibility, care, and a focus on long-term contribution.
             </p>
           </div>
-
-          <div class="impact-split">
-            <div class="impact-art" data-aos="fade-up">
-              <div class="frame frame-parallax" data-parallax="26">
-                <img src="/img/social/csr2.webp" alt="STARTRADER giving back to the community" loading="lazy" width="1000" height="668" />
-              </div>
-            </div>
-
-            <div class="impact-copy" data-aos="fade-up" data-aos-delay="100">
+            <div class="impact-copy" data-aos="fade-up" data-aos-delay="160">
               <p>
                 These initiatives turn our values into action and help us support the people and
                 communities around us.
@@ -475,13 +495,18 @@
                 <p>Our goal is simple: create a positive impact beyond our business.</p>
                 <span>What impact means to us</span>
               </div>
+          </div>
+          </div>
+          <div class="impact2-art" data-aos="fade-up" data-aos-delay="100">
+            <div class="frame frame-parallax" data-parallax="26">
+              <img src="/img/social/csr2.webp" alt="STARTRADER giving back to the community" loading="lazy" width="1000" height="668" />
             </div>
           </div>
         </div>
       </section>
 
       <!-- ───────── CSR GALLERY ───────── -->
-      <section class="about-section sec-tint" style="padding-top: 0">
+      <section class="about-section sec-tint v2-light" style="padding-top: 0">
         <div class="shell" style="position: relative">
           <div class="sec-head is-centered">
             <div data-aos="fade-up" style="display: flex; justify-content: center">
@@ -541,135 +566,115 @@
       </section>
 
       <!-- ───────── FOCUS AREAS ───────── -->
-      <section class="about-section" style="background: var(--tint-20)">
-        <div class="atmos">
-          <span class="atmos-orb atmos-orb-accent" style="left: -12%; bottom: -16%; height: 520px; width: 520px"></span>
-        </div>
-
-        <div class="shell" style="position: relative">
-          <div class="sec-head is-centered">
-            <div data-aos="fade-up" style="display: flex; justify-content: center">
-              <span class="eyebrow">THE FOCUS BEHIND OUR IMPACT</span>
+      <section class="about-section v2-dark" data-vals>
+        <div class="shell vals">
+          <div class="vals-aside">
+            <div data-aos="fade-up"><span class="eyebrow">THE FOCUS BEHIND OUR IMPACT</span></div>
+            <h2 class="vals-title" data-aos="fade-up" data-aos-delay="60">Where Purpose Becomes Action</h2>
+            <p class="vals-lead" data-aos="fade-up" data-aos-delay="120">STARCARES focuses its efforts across five key areas, each reflecting where we contribute and how our initiatives take shape.</p>
+            <div class="vals-visual vals-glass" data-aos="fade-up" data-aos-delay="160">
+              <img src="/img/home/glass-social.webp" alt="" loading="lazy" width="1000" height="1000" />
             </div>
-            <h2 data-aos="fade-up" data-aos-delay="60">Where Purpose Becomes Action</h2>
-            <p data-aos="fade-up" data-aos-delay="120">
-              STARCARES focuses its efforts across five key areas, each reflecting where we
-              contribute and how our initiatives take shape.
-            </p>
           </div>
 
-          <div class="initiatives" data-stagger="0.09">
-            <article class="initiative glass">
-              <div class="initiative-body">
-                <span class="initiative-num">01</span>
-                <h3>Child Welfare</h3>
-                <p>Slum care, CCD programs, children’s celebrations</p>
-              </div>
+          <div class="vals-list">
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">01</span>
+              <h3 class="vals-name">Child Welfare</h3>
+              <p class="vals-text">Slum care, CCD programs, children’s celebrations</p>
             </article>
-            <article class="initiative glass">
-              <div class="initiative-body">
-                <span class="initiative-num">02</span>
-                <h3>Sports Infrastructure</h3>
-                <p>Basketball courts, NBA programs, sports foundations</p>
-              </div>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">02</span>
+              <h3 class="vals-name">Sports Infrastructure</h3>
+              <p class="vals-text">Basketball courts, NBA programs, sports foundations</p>
             </article>
-            <article class="initiative glass">
-              <div class="initiative-body">
-                <span class="initiative-num">03</span>
-                <h3>Education and AI</h3>
-                <p>University keynotes, AI in finance, youth education</p>
-              </div>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">03</span>
+              <h3 class="vals-name">Education and AI</h3>
+              <p class="vals-text">University keynotes, AI in finance, youth education</p>
             </article>
-            <article class="initiative glass">
-              <div class="initiative-body">
-                <span class="initiative-num">04</span>
-                <h3>Community Aid</h3>
-                <p>Iftar meals, disaster relief, animal welfare, shelter</p>
-              </div>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">04</span>
+              <h3 class="vals-name">Community Aid</h3>
+              <p class="vals-text">Iftar meals, disaster relief, animal welfare, shelter</p>
             </article>
-            <article class="initiative glass">
-              <div class="initiative-body">
-                <span class="initiative-num">05</span>
-                <h3>Environment and Inclusion</h3>
-                <p>Tree planting, gender empowerment, people of determination</p>
-              </div>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">05</span>
+              <h3 class="vals-name">Environment and Inclusion</h3>
+              <p class="vals-text">Tree planting, gender empowerment, people of determination</p>
             </article>
           </div>
         </div>
       </section>
 
       <!-- ───────── CLOSING CTA ───────── -->
-      <section class="cta-section">
-        <div class="shell">
-          <div class="cta-panel cta-panel-band" data-aos="fade-up">
-            <div class="cta-copy cta-copy-center">
-              <h2 class="section-title">Join a team that believes meaningful work goes beyond the role.</h2>
-              <a class="btn btn-primary btn-tall" href="/starscout.html">Experience STARTRADER</a>
-            </div>
-          </div>
+      <section class="hcta">
+        <div class="shell hcta-row" data-aos="fade-up">
+          <h2 class="hcta-title">Join a team that believes meaningful work goes beyond the role.</h2>
+          <a class="hx-btn" href="/starscout.html">
+            Experience STARTRADER
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="shell" data-aos="fade-up">
-        <div class="footer-top">
+    <footer class="hfoot">
+      <div class="shell">
+        <div class="hfoot-mid">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
-          <span class="footer-rule"></span>
-          <ul class="socials">
+          <ul class="footer-nav hfoot-nav">
+            <li><a href="/">Home</a></li>
+            <li><a href="/starlife.html">StarLife</a></li>
+            <li><a href="/starscout.html">StarScout</a></li>
+            <li><a href="/starsocial.html">StarSocial</a></li>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/starblog.html">StarBlog</a></li>
+          </ul>
+        </div>
+
+        <div class="hfoot-bottom">
+          <p>©2026 STARTRADER CAREERS. All Rights Reserved.</p>
+          <a class="hfoot-privacy" href="#">Privacy &amp; policy</a>
+          <ul class="hfoot-socials">
             <li>
-              <a class="social" href="#" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social is-highlight" href="#" aria-label="LinkedIn">
+              <a href="#" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 7.5a1.94 1.94 0 11-.01-3.88 1.94 1.94 0 01.01 3.88zM8.6 20H5.28V9.25H8.6V20zM19.99 20h-3.31v-5.23c0-1.25-.02-2.85-1.74-2.85-1.74 0-2.01 1.36-2.01 2.76V20H9.62V9.25h3.18v1.47h.05c.44-.84 1.53-1.73 3.14-1.73 3.36 0 3.98 2.21 3.98 5.08V20z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="Twitter">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="YouTube">
+              <a href="#" aria-label="YouTube">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.5 2.5 0 00-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 002.42 7.2 26.2 26.2 0 002 12a26.2 26.2 0 00.42 4.81 2.5 2.5 0 001.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 001.76-1.77A26.2 26.2 0 0022 12a26.2 26.2 0 00-.42-4.81zM10 15V9l5.2 3-5.2 3z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="TikTok">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="TikTok">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2h-3v12.2a2.3 2.3 0 11-2.3-2.3c.23 0 .46.03.67.1V8.95a5.6 5.6 0 00-.67-.04 5.4 5.4 0 105.4 5.4V8.78a6.6 6.6 0 003.9 1.26V7.03A3.84 3.84 0 0116.5 4z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
               </a>
             </li>
           </ul>
         </div>
-
-        <div class="footer-mid">
-          <ul class="footer-nav">
-            <li><a href="/">Home</a></li>
-            <li><a href="/starscout.html">StarScout</a></li>
-            <li><a href="/about.html">About Us</a></li>
-            <li><a href="/starlife.html">StarLife</a></li>
-            <li><a href="/starsocial.html">StarSocial</a></li>
-            <li><a href="/starblog.html">StarBlog</a></li>
-          </ul>
-          <a class="footer-privacy" href="#">Privacy &amp; policy</a>
-        </div>
-
-        <div class="footer-divider"></div>
-        <p class="footer-copy">©2026 STARTRADER CAREERS. All Rights Reserved.</p>
       </div>
     </footer>
   </body>

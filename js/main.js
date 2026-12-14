@@ -208,6 +208,39 @@
     io.observe(quote);
   }
 
+
+  /* ── Values list (pinned intro, numbered items) ────────────────────── */
+  // The item nearest the middle of the screen is "in focus"; on StarScout
+  // the photo beside the list follows it. One observer, no scroll handler.
+  function initVals() {
+    $$("[data-vals]").forEach(function (root) {
+      var items = $$("[data-vals-item]", root);
+      var shots = $$("[data-vals-shot]", root);
+      if (!items.length) return;
+      var setActive = function (i) {
+        items.forEach(function (it, n) {
+          it.classList.toggle("is-active", n === i);
+        });
+        shots.forEach(function (sh, n) {
+          sh.classList.toggle("is-active", n === i);
+        });
+      };
+      setActive(0);
+      if (!("IntersectionObserver" in window)) return;
+      var io = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) setActive(items.indexOf(e.target));
+          });
+        },
+        { rootMargin: "-45% 0px -45% 0px" }
+      );
+      items.forEach(function (it) {
+        io.observe(it);
+      });
+    });
+  }
+
   /* ── Magnetic buttons ───────────────────────────────────────────────── */
   // Elements with [data-magnetic] lean toward the cursor and spring back.
   function initMagnetic() {
@@ -1758,6 +1791,7 @@
     initProductBento();
     initJurisdictions();
     initTraits();
+    initVals();
     initTimeline();
     initBlogIndex();
     initBlogHome();

@@ -15,7 +15,9 @@
     />
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
     <link rel="stylesheet" href="/css/style.css" />
-    <link rel="preload" as="image" href="/img/life/banner.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="/css/v2-dark.css" />
+    <link rel="stylesheet" href="/css/v2.css" />
+    <link rel="preload" as="image" href="/img/life/banner-v2.webp" fetchpriority="high" />
     <meta property="og:site_name" content="STARTRADER Careers" />
     <meta property="og:title" content="StarLife · STARTRADER Careers" />
     <meta property="og:description" content="Life at STARTRADER: our culture, celebrations and the people who make the work worth showing up for." />
@@ -90,7 +92,7 @@
 .culture-frame .frame {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
   box-shadow: var(--sh-lift);
 }
 
@@ -321,7 +323,7 @@
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 2px;
   background: var(--tint-45);
   transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
@@ -358,8 +360,8 @@
   font-weight: 500;
   color: var(--deep);
   opacity: 0;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   transition: all 0.35s var(--ease);
 }
 
@@ -457,7 +459,7 @@
 .culture-frame {
   position: relative;
   aspect-ratio: 4 / 5;
-  border-radius: 28px;
+  border-radius: 2px;
   overflow: hidden;
 }
 
@@ -534,16 +536,112 @@
   }
 }
     </style>
+    <!-- dark variant of the styles above, active inside .v2-dark sections (generated) -->
+    <style id="v2-dark">
+.v2-dark .life-hero,
+.life-hero.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .life-hero .eyebrow,
+.life-hero.v2-dark .eyebrow {
+  border-color: rgba(255, 255, 255, 0.175);
+}
+.v2-dark .life-hero .btn-ghost,
+.life-hero.v2-dark .btn-ghost {
+  border-color: rgba(255, 255, 255, 0.125);
+  background: rgba(255, 255, 255, 0.042);
+}
+.v2-dark .life-hero .btn-ghost:hover,
+.life-hero.v2-dark .btn-ghost:hover {
+  background: rgba(6, 10, 28, 0.81);
+}
+@media (max-width: 700px) {
+.v2-dark .life-hero .video-hero-scrim,
+.life-hero.v2-dark .video-hero-scrim {
+  background: linear-gradient(to right, rgba(6, 10, 28, 0.855) 0%, rgba(255, 255, 255, 0.057) 55%, rgba(255, 255, 255, 0.035) 100%);
+}
+}
+.v2-dark .reel-brand img,
+.reel-brand.v2-dark img {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .reel-kind,
+.reel-kind.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.064);
+}
+.v2-dark .reel-btn-solid,
+.reel-btn-solid.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .reel-btn-solid:hover,
+.reel-btn-solid:hover.v2-dark {
+  box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.6);
+}
+.v2-dark .reel-btn-line,
+.reel-btn-line.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.088);
+}
+.v2-dark .reel-btn-line:hover,
+.reel-btn-line:hover.v2-dark {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.01);
+}
+.v2-dark .reel-ctl,
+.reel-ctl.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.072);
+}
+.v2-dark .reel-ctl:hover,
+.reel-ctl:hover.v2-dark {
+  background: rgba(255, 255, 255, 0.011);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+.v2-dark .reel-progress,
+.reel-progress.v2-dark {
+  background: rgba(255, 255, 255, 0.013);
+}
+.v2-dark .reel-progress i,
+.reel-progress.v2-dark i {
+  background: linear-gradient(to right, var(--accent), rgba(6, 10, 28, 0.9));
+}
+.v2-dark .shelf-play,
+.shelf-play.v2-dark {
+  background: rgba(6, 10, 28, 0.846);
+}
+.v2-dark .shelf-now i,
+.shelf-now.v2-dark i {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .shelf-card:hover h4,
+.shelf-card:hover.v2-dark h4 {
+  color: var(--accent);
+}
+.v2-dark .principle,
+.principle.v2-dark {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .principle:last-child,
+.principle:last-child.v2-dark {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .principle-num,
+.principle-num.v2-dark {
+  color: rgba(255, 255, 255, 0.3);
+}
+.v2-dark .principle:hover .principle-num,
+.principle:hover.v2-dark .principle-num {
+  color: var(--accent);
+}
+    </style>
   </head>
-  <body>
-<header class="site-header">
+  <body class="v2">
+    <header class="site-header">
       <div class="nav-bar">
         <nav class="nav shell" aria-label="Main">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
 
@@ -557,7 +655,7 @@
           </ul>
 
           <div class="nav-actions">
-            <a class="btn btn-primary nav-cta" href="/starscout.html">Join Us</a>
+            <a class="hx-btn nav-cta" href="/starscout.html">Join Us</a>
             <button
               class="nav-toggle"
               type="button"
@@ -586,36 +684,21 @@
 
     <main>
       <!-- ───────── VIDEO BANNER ───────── -->
-      <section class="video-hero life-hero">
-        <img
-          class="video-hero-poster"
-          src="/img/life/banner.webp"
-          alt="Two executives shake hands over a basketball at a STARTRADER partnership event"
-          width="2400"
-          height="1256"
-          fetchpriority="high"
-        />
-        <div class="video-hero-scrim"></div>
+      <section class="pb">
+        <div class="shell pb-head pb-head--split">
+          <h1 class="pb-title">STARLIFE</h1>
+          <div>
+            <p class="pb-sub">We work hard, no doubt! We don’t settle for average. But we also know that success is best celebrated together. That’s why we party even harder, building stronger bonds, fueling motivation, and making every achievement more meaningful.</p>
 
-        <div class="shell video-hero-inner">
-          <div class="video-hero-copy" data-stagger="0.12">
-            <div><span class="eyebrow">STARLIFE</span></div>
-            <div>
-              <h1>STARLIFE</h1>
-            </div>
-            <div>
-              <p>
-                We work hard, no doubt! We don’t settle for average. But we also know that success is
-                best celebrated together. That’s why we party even harder, building stronger bonds,
-                fueling motivation, and making every achievement more meaningful.
-              </p>
-            </div>
           </div>
+        </div>
+        <div class="pb-media" data-parallax="60">
+          <img src="/img/life/banner-v2.webp" alt="Colleagues raise their glasses at an evening celebration on a rooftop" width="2400" height="1021" fetchpriority="high" />
         </div>
       </section>
 
       <!-- ───────── SHOWREEL ───────── -->
-      <section class="about-section sec-tint" data-reel>
+      <section class="about-section sec-tint v2-light" data-reel>
         <div class="atmos">
           <span class="atmos-orb atmos-orb-blue" style="right: -12%; top: -6%; height: 540px; width: 540px"></span>
         </div>
@@ -770,136 +853,105 @@
       </section>
 
       <!-- ───────── CULTURE ───────── -->
-      <section class="about-section" style="background: var(--tint-20)">
-        <div class="atmos">
-          <span class="atmos-orb atmos-orb-accent" style="left: -12%; bottom: -14%; height: 500px; width: 500px"></span>
-        </div>
-
-        <div class="shell" style="position: relative">
-          <div class="sec-head">
+      <section class="about-section v2-dark" data-vals>
+        <div class="shell vals">
+          <div class="vals-aside">
             <div data-aos="fade-up"><span class="eyebrow">OUR CULTURE</span></div>
-            <h2 data-aos="fade-up" data-aos-delay="60">STARLIFE</h2>
-            <p data-aos="fade-up" data-aos-delay="120">
-              The culture, experiences and everyday moments that shape life at STARTRADER.
-            </p>
+            <h2 class="vals-title" data-aos="fade-up" data-aos-delay="60">STARLIFE</h2>
+            <p class="vals-lead" data-aos="fade-up" data-aos-delay="120">The culture, experiences and everyday moments that shape life at STARTRADER.</p>
+            <div class="vals-visual vals-glass" data-aos="fade-up" data-aos-delay="160">
+              <img src="/img/home/glass-life.webp" alt="" loading="lazy" width="1000" height="1000" />
+            </div>
           </div>
 
-          <div class="culture">
-            <div class="culture-visual" data-aos="fade-up">
-              <div class="culture-frame">
-                <div class="frame frame-parallax" data-parallax="26">
-                  <img src="/img/life/culture.webp" alt="Life at STARTRADER" loading="lazy" width="600" height="900" />
-                </div>
-              </div>
-            </div>
-
-            <div data-stagger="0.09">
-              <article class="principle">
-                <span class="principle-num">01</span>
-                <div>
-                  <h3>Better Together</h3>
-                  <p>
-                    Open communication and shared ideas bring teams closer across roles and offices.
-                  </p>
-                </div>
-              </article>
-
-              <article class="principle">
-                <span class="principle-num">02</span>
-                <div>
-                  <h3>Different Perspectives</h3>
-                  <p>
-                    Different backgrounds and experiences shape how we think, create and work.
-                  </p>
-                </div>
-              </article>
-
-              <article class="principle">
-                <span class="principle-num">03</span>
-                <div>
-                  <h3>Beyond Work</h3>
-                  <p>
-                    Events, activities and social moments add more to the STARTRADER experience outside daily work.
-                  </p>
-                </div>
-              </article>
-            </div>
+          <div class="vals-list">
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">01</span>
+              <h3 class="vals-name">Better Together</h3>
+              <p class="vals-text">Open communication and shared ideas bring teams closer across roles and offices.</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">02</span>
+              <h3 class="vals-name">Different Perspectives</h3>
+              <p class="vals-text">Different backgrounds and experiences shape how we think, create and work.</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">03</span>
+              <h3 class="vals-name">Beyond Work</h3>
+              <p class="vals-text">Events, activities and social moments add more to the STARTRADER experience outside daily work.</p>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- ───────── CLOSING CTA ───────── -->
-      <section class="cta-section">
-        <div class="shell">
-          <div class="cta-panel cta-panel-band" data-aos="fade-up">
-            <div class="cta-copy cta-copy-center">
-              <h2 class="section-title">It isn’t just about work,<br />it’s about making an impact.</h2>
-              <a class="btn btn-primary btn-tall" href="/starsocial.html">Explore Our Social Impact</a>
-            </div>
-          </div>
+      <section class="hcta">
+        <div class="shell hcta-row" data-aos="fade-up">
+          <h2 class="hcta-title">It isn’t just about work,<br />it’s about making an impact.</h2>
+          <a class="hx-btn" href="/starsocial.html">
+            Explore Our Social Impact
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="shell" data-aos="fade-up">
-        <div class="footer-top">
+    <footer class="hfoot">
+      <div class="shell">
+        <div class="hfoot-mid">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
-          <span class="footer-rule"></span>
-          <ul class="socials">
+          <ul class="footer-nav hfoot-nav">
+            <li><a href="/">Home</a></li>
+            <li><a href="/starlife.html">StarLife</a></li>
+            <li><a href="/starscout.html">StarScout</a></li>
+            <li><a href="/starsocial.html">StarSocial</a></li>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/starblog.html">StarBlog</a></li>
+          </ul>
+        </div>
+
+        <div class="hfoot-bottom">
+          <p>©2026 STARTRADER CAREERS. All Rights Reserved.</p>
+          <a class="hfoot-privacy" href="#">Privacy &amp; policy</a>
+          <ul class="hfoot-socials">
             <li>
-              <a class="social" href="#" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social is-highlight" href="#" aria-label="LinkedIn">
+              <a href="#" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 7.5a1.94 1.94 0 11-.01-3.88 1.94 1.94 0 01.01 3.88zM8.6 20H5.28V9.25H8.6V20zM19.99 20h-3.31v-5.23c0-1.25-.02-2.85-1.74-2.85-1.74 0-2.01 1.36-2.01 2.76V20H9.62V9.25h3.18v1.47h.05c.44-.84 1.53-1.73 3.14-1.73 3.36 0 3.98 2.21 3.98 5.08V20z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="Twitter">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="YouTube">
+              <a href="#" aria-label="YouTube">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.5 2.5 0 00-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 002.42 7.2 26.2 26.2 0 002 12a26.2 26.2 0 00.42 4.81 2.5 2.5 0 001.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 001.76-1.77A26.2 26.2 0 0022 12a26.2 26.2 0 00-.42-4.81zM10 15V9l5.2 3-5.2 3z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="TikTok">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="TikTok">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2h-3v12.2a2.3 2.3 0 11-2.3-2.3c.23 0 .46.03.67.1V8.95a5.6 5.6 0 00-.67-.04 5.4 5.4 0 105.4 5.4V8.78a6.6 6.6 0 003.9 1.26V7.03A3.84 3.84 0 0116.5 4z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
               </a>
             </li>
           </ul>
         </div>
-
-        <div class="footer-mid">
-          <ul class="footer-nav">
-            <li><a href="/">Home</a></li>
-            <li><a href="/starscout.html">StarScout</a></li>
-            <li><a href="/about.html">About Us</a></li>
-            <li><a href="/starlife.html">StarLife</a></li>
-            <li><a href="/starsocial.html">StarSocial</a></li>
-            <li><a href="/starblog.html">StarBlog</a></li>
-          </ul>
-          <a class="footer-privacy" href="#">Privacy &amp; policy</a>
-        </div>
-
-        <div class="footer-divider"></div>
-        <p class="footer-copy">©2026 STARTRADER CAREERS. All Rights Reserved.</p>
       </div>
     </footer>
   </body>

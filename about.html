@@ -15,7 +15,9 @@
     />
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
     <link rel="stylesheet" href="/css/style.css" />
-    <link rel="preload" as="image" href="/img/about/banner.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="/css/v2-dark.css" />
+    <link rel="stylesheet" href="/css/v2.css" />
+    <link rel="preload" as="image" href="/img/about/banner-v2.webp" fetchpriority="high" />
     <meta property="og:site_name" content="STARTRADER Careers" />
     <meta property="og:title" content="About Us · STARTRADER Careers" />
     <meta property="og:description" content="STARTRADER is built by people and powered by purpose — our mission, values, global presence and 30+ industry awards." />
@@ -89,20 +91,20 @@
 .about-split-art .mask-wipe {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
 }
 
 .about-split-art .frame {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
   box-shadow: var(--sh-lift);
 }
 
 .awards-shot .frame {
   height: 100%;
   width: 100%;
-  border-radius: 28px;
+  border-radius: 2px;
 }
 
 @keyframes wave-draw {
@@ -156,7 +158,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: 2px;
   transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.45s var(--ease);
 }
 
@@ -315,7 +317,7 @@
 }
 
 .stat-cell {
-  border-radius: 16px;
+  border-radius: 2px;
   padding: 16px 18px;
   transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
@@ -443,7 +445,7 @@
 .awards-shot {
   position: relative;
   height: 380px;
-  border-radius: 28px;
+  border-radius: 2px;
   overflow: hidden;
 }
 
@@ -479,10 +481,10 @@
   min-height: 112px;
   place-items: center;
   border: 1px solid rgba(28, 31, 42, 0.07);
-  border-radius: 18px;
+  border-radius: 2px;
   background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   padding: 20px;
   transition: all 0.4s var(--ease);
 }
@@ -591,7 +593,7 @@
   height: 38px;
   width: 38px;
   flex-shrink: 0;
-  border-radius: 10px;
+  border-radius: 2px;
   object-fit: cover;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
   filter: grayscale(0.6);
@@ -704,7 +706,7 @@
 .pb-card {
   position: relative;
   overflow: hidden;
-  border-radius: 26px;
+  border-radius: 2px;
   transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
 }
 
@@ -731,7 +733,7 @@
   width: 64px;
   flex-shrink: 0;
   place-items: center;
-  border-radius: 18px;
+  border-radius: 2px;
   background: linear-gradient(145deg, rgba(218, 227, 237, 0.7), rgba(218, 227, 237, 0.25));
   transition: transform 0.4s var(--ease);
 }
@@ -766,16 +768,104 @@
   justify-content: center;
 }
     </style>
+    <!-- dark variant of the styles above, active inside .v2-dark sections (generated) -->
+    <style id="v2-dark">
+.v2-dark .about-hero,
+.about-hero.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .about-hero .eyebrow,
+.about-hero.v2-dark .eyebrow {
+  border-color: rgba(255, 255, 255, 0.175);
+}
+.v2-dark .about-hero .btn-ghost,
+.about-hero.v2-dark .btn-ghost {
+  border-color: rgba(255, 255, 255, 0.125);
+  background: rgba(255, 255, 255, 0.042);
+}
+.v2-dark .about-hero .btn-ghost:hover,
+.about-hero.v2-dark .btn-ghost:hover {
+  background: rgba(6, 10, 28, 0.81);
+}
+@media (max-width: 700px) {
+.v2-dark .about-hero .video-hero-scrim,
+.about-hero.v2-dark .video-hero-scrim {
+  background: linear-gradient(to right, rgba(6, 10, 28, 0.855) 0%, rgba(255, 255, 255, 0.057) 55%, rgba(255, 255, 255, 0.035) 100%);
+}
+}
+.v2-dark .pillar-num,
+.pillar-num.v2-dark {
+  color: rgba(255, 255, 255, 0.35);
+}
+.v2-dark .pillar-body h3,
+.pillar-body.v2-dark h3 {
+  color: var(--accent);
+}
+.v2-dark .pillar-values::after,
+.pillar-values.v2-dark::after {
+  background: rgba(255, 255, 255, 0.046);
+}
+.v2-dark .stat-cell strong,
+.stat-cell.v2-dark strong {
+  color: var(--accent);
+}
+.v2-dark .awards-bignum,
+.awards-bignum.v2-dark {
+  color: var(--accent);
+}
+.v2-dark .badge-chip,
+.badge-chip.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.035);
+  background: rgba(255, 255, 255, 0.05);
+}
+.v2-dark .presence-count strong,
+.presence-count.v2-dark strong {
+  color: var(--accent);
+}
+.v2-dark .jur,
+.jur.v2-dark {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .jur:last-child,
+.jur:last-child.v2-dark {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .jur-flag,
+.jur-flag.v2-dark {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.084);
+}
+.v2-dark .jur-name,
+.jur-name.v2-dark {
+  color: rgba(255, 255, 255, 0.5);
+}
+.v2-dark .jur-sign,
+.jur-sign.v2-dark {
+  color: rgba(255, 255, 255, 0.4);
+}
+.v2-dark .jur.is-active .jur-sign,
+.jur.is-active.v2-dark .jur-sign {
+  color: var(--accent);
+}
+.v2-dark .pb-tile,
+.pb-tile.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.035);
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .pb-icon,
+.pb-icon.v2-dark {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.049), rgba(255, 255, 255, 0.018));
+}
+    </style>
   </head>
-  <body>
-<header class="site-header">
+  <body class="v2">
+    <header class="site-header">
       <div class="nav-bar">
         <nav class="nav shell" aria-label="Main">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
 
@@ -789,7 +879,7 @@
           </ul>
 
           <div class="nav-actions">
-            <a class="btn btn-primary nav-cta" href="/starscout.html">Join Us</a>
+            <a class="hx-btn nav-cta" href="/starscout.html">Join Us</a>
             <button
               class="nav-toggle"
               type="button"
@@ -818,46 +908,31 @@
 
     <main>
       <!-- ───────── VIDEO BANNER ───────── -->
-      <section class="video-hero about-hero">
-        <img
-          class="video-hero-poster"
-          src="/img/about/banner.webp"
-          alt="A rider on a white horse waves the STARTRADER flag across a green field"
-          width="2400"
-          height="1256"
-          fetchpriority="high"
-        />
-        <div class="video-hero-scrim"></div>
-
-        <div class="shell video-hero-inner">
-          <div class="video-hero-copy" data-stagger="0.12">
-            <div><span class="eyebrow">ABOUT STARTRADER</span></div>
-            <div>
-              <h1>Built by people,<br />powered by <em>purpose</em></h1>
-            </div>
-            <div>
-              <p>
-                STARTRADER isn’t just a globally leading broker — it’s a collective of talent
-                charting new paths, challenging norms, and building success together.
-              </p>
-            </div>
-            <div>
-              <div class="video-hero-actions">
-                <a class="btn btn-primary btn-hero" href="/starscout.html">
-                  Explore open roles
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </a>
-                <a class="btn btn-hero btn-ghost" href="/starlife.html">See life here</a>
-              </div>
+      <section class="pb">
+        <div class="shell pb-head">
+          <span class="pb-kicker">ABOUT STARTRADER</span>
+          <div>
+            <h1 class="pb-title">Built by people,<br />powered by <em>purpose</em></h1>
+            <p class="pb-sub">STARTRADER isn’t just a globally leading broker — it’s a collective of talent charting new paths, challenging norms, and building success together.</p>
+            <div class="pb-actions">
+              <a class="hx-btn hx-btn-solid" href="/starscout.html">
+                Explore open roles
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="hx-btn" href="/starlife.html">
+                See life here
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
             </div>
           </div>
+        </div>
+        <div class="pb-media" data-parallax="60">
+          <img src="/img/about/banner-v2.webp" alt="An international team meets in a modern office overlooking the city skyline at dusk" width="2400" height="1021" fetchpriority="high" />
         </div>
       </section>
 
       <!-- ───────── MISSION / VALUES / VISION ───────── -->
-      <section class="about-section sec-tint">
+      <section class="about-section sec-tint v2-light">
         <div class="atmos">
           <span class="atmos-orb atmos-orb-blue" style="right: -12%; top: -8%; height: 560px; width: 560px"></span>
         </div>
@@ -938,7 +1013,7 @@
       </section>
 
       <!-- ───────── A GLOBAL FORCE ───────── -->
-      <section class="about-section" style="background: var(--tint-20)">
+      <section class="about-section v2-dark" style="background: var(--tint-20)">
         <div class="atmos">
           <span class="atmos-orb atmos-orb-accent" style="left: -12%; bottom: -18%; height: 520px; width: 520px"></span>
         </div>
@@ -993,7 +1068,7 @@
       </section>
 
       <!-- ───────── OUR AWARDS ───────── -->
-      <section class="about-section sec-white">
+      <section class="about-section sec-white v2-light">
         <div class="atmos">
           <span class="atmos-orb atmos-orb-blue" style="left: -10%; top: 8%; height: 480px; width: 480px"></span>
         </div>
@@ -1040,110 +1115,53 @@
       </section>
 
       <!-- ───────── GLOBAL PRESENCE ───────── -->
-      <section class="about-section" style="background: var(--tint-20)" data-jurisdictions>
-        <div class="atmos">
-          <span class="atmos-orb atmos-orb-blue" style="right: -10%; top: 4%; height: 500px; width: 500px"></span>
-        </div>
-
-        <div class="shell presence" style="position: relative">
-          <div class="presence-aside">
+      <section class="about-section v2-dark" data-vals>
+        <div class="shell vals">
+          <div class="vals-aside">
             <div data-aos="fade-up"><span class="eyebrow">GLOBAL PRESENCE</span></div>
-            <h2 data-aos="fade-up" data-aos-delay="60" style="margin-top: 22px; font-size: clamp(30px, 4vw, 46px); line-height: 1.08; letter-spacing: -1.3px">
-              Global presence
-            </h2>
-            <p data-aos="fade-up" data-aos-delay="120" style="margin-top: 18px; font-size: 15px; line-height: 1.75; color: var(--muted); max-width: 380px">
-              From our humble beginnings, we’ve expanded our reach across the globe. Our commitment
-              to regulatory compliance and excellence has led us to secure multiple licenses:
-            </p>
-            <div class="presence-count" data-aos="fade-up" data-aos-delay="180">
+            <h2 class="vals-title" data-aos="fade-up" data-aos-delay="60">Global presence</h2>
+            <p class="vals-lead" data-aos="fade-up" data-aos-delay="120">From our humble beginnings, we’ve expanded our reach across the globe. Our commitment to regulatory compliance and excellence has led us to secure multiple licenses:</p>
+            <div class="presence-count vals-stat" data-aos="fade-up" data-aos-delay="180">
               <strong data-counter="5" data-duration="1.2">0</strong>
               <span>regulated jurisdictions</span>
             </div>
+            <div class="vals-visual vals-glass" data-aos="fade-up" data-aos-delay="160">
+              <img src="/img/home/glass-globe.webp" alt="" loading="lazy" width="1000" height="1000" />
+            </div>
           </div>
 
-          <div data-aos="fade-up" data-aos-delay="100">
-            <div class="jurisdictions">
-              <div class="jur is-active">
-                <button type="button" aria-expanded="true">
-                  <img class="jur-flag" src="/img/about/flag-au.webp" alt="" loading="lazy" width="512" height="512" />
-                  <span class="jur-name">Australia</span>
-                  <span class="jur-sign" aria-hidden="true"></span>
-                </button>
-                <span class="jur-reveal">
-                  <p>
-                    STARTRADER Prime Global Pty Ltd (ACN 156 005 668) holds Australian Financial
-                    Services Licence (AFSL) No. 421210 and is regulated by the Australian Securities
-                    and Investments Commission (ASIC).
-                  </p>
-                </span>
-              </div>
-
-              <div class="jur">
-                <button type="button" aria-expanded="false">
-                  <img class="jur-flag" src="/img/about/flag-ae.webp" alt="" loading="lazy" width="512" height="512" />
-                  <span class="jur-name">United Arab Emirates</span>
-                  <span class="jur-sign" aria-hidden="true"></span>
-                </button>
-                <span class="jur-reveal">
-                  <p>
-                    STARTRADER Global Financial Consultation &amp; Financial Analysis LLC is a Category 5
-                    licensee regulated by the Capital Market Authority (CMA) under Licence No.
-                    20200000241, authorised to conduct Introduction and Promotion activities.
-                  </p>
-                </span>
-              </div>
-
-              <div class="jur">
-                <button type="button" aria-expanded="false">
-                  <img class="jur-flag" src="/img/about/flag-sc.webp" alt="" loading="lazy" width="512" height="512" />
-                  <span class="jur-name">Seychelles</span>
-                  <span class="jur-sign" aria-hidden="true"></span>
-                </button>
-                <span class="jur-reveal">
-                  <p>
-                    STARTRADER Limited is a Securities Dealer regulated by the Financial Services
-                    Authority (FSA) of Seychelles under Licence No. SD049, with Registration No.
-                    8427362-1.
-                  </p>
-                </span>
-              </div>
-
-              <div class="jur">
-                <button type="button" aria-expanded="false">
-                  <img class="jur-flag" src="/img/about/flag-mu.webp" alt="" loading="lazy" width="60" height="60" />
-                  <span class="jur-name">Mauritius</span>
-                  <span class="jur-sign" aria-hidden="true"></span>
-                </button>
-                <span class="jur-reveal">
-                  <p>
-                    STARTRADER Financial Markets Limited is an Investment Dealer (Full Service Dealer
-                    excluding Underwriting) regulated by the Financial Services Commission (FSC) of
-                    Mauritius under Licence No. GB24203371.
-                  </p>
-                </span>
-              </div>
-
-              <div class="jur">
-                <button type="button" aria-expanded="false">
-                  <img class="jur-flag" src="/img/about/flag-za.webp" alt="" loading="lazy" width="512" height="512" />
-                  <span class="jur-name">South Africa</span>
-                  <span class="jur-sign" aria-hidden="true"></span>
-                </button>
-                <span class="jur-reveal">
-                  <p>
-                    STARTRADER International Pty Ltd is a Financial Services Provider regulated by the
-                    Financial Sector Conduct Authority (FSCA) of South Africa under FSP No. 52464,
-                    with Registration No. 2022/435897/07.
-                  </p>
-                </span>
-              </div>
-            </div>
+          <div class="vals-list">
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">01</span>
+              <h3 class="vals-name vals-name--flag"><img class="vals-flag" src="/img/about/flag-au.webp" alt="" loading="lazy" width="512" height="512" />Australia</h3>
+              <p class="vals-text">STARTRADER Prime Global Pty Ltd (ACN 156 005 668) holds Australian Financial Services Licence (AFSL) No. 421210 and is regulated by the Australian Securities and Investments Commission (ASIC).</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">02</span>
+              <h3 class="vals-name vals-name--flag"><img class="vals-flag" src="/img/about/flag-ae.webp" alt="" loading="lazy" width="512" height="512" />United Arab Emirates</h3>
+              <p class="vals-text">STARTRADER Global Financial Consultation &amp; Financial Analysis LLC is a Category 5 licensee regulated by the Capital Market Authority (CMA) under Licence No. 20200000241, authorised to conduct Introduction and Promotion activities.</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">03</span>
+              <h3 class="vals-name vals-name--flag"><img class="vals-flag" src="/img/about/flag-sc.webp" alt="" loading="lazy" width="512" height="512" />Seychelles</h3>
+              <p class="vals-text">STARTRADER Limited is a Securities Dealer regulated by the Financial Services Authority (FSA) of Seychelles under Licence No. SD049, with Registration No. 8427362-1.</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">04</span>
+              <h3 class="vals-name vals-name--flag"><img class="vals-flag" src="/img/about/flag-mu.webp" alt="" loading="lazy" width="512" height="512" />Mauritius</h3>
+              <p class="vals-text">STARTRADER Financial Markets Limited is an Investment Dealer (Full Service Dealer excluding Underwriting) regulated by the Financial Services Commission (FSC) of Mauritius under Licence No. GB24203371.</p>
+            </article>
+            <article class="vals-item" data-vals-item>
+              <span class="vals-num">05</span>
+              <h3 class="vals-name vals-name--flag"><img class="vals-flag" src="/img/about/flag-za.webp" alt="" loading="lazy" width="512" height="512" />South Africa</h3>
+              <p class="vals-text">STARTRADER International Pty Ltd is a Financial Services Provider regulated by the Financial Sector Conduct Authority (FSCA) of South Africa under FSP No. 52464, with Registration No. 2022/435897/07.</p>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- ───────── OUR PRODUCTS (bento) ───────── -->
-      <section class="about-section sec-white" data-pbento>
+      <section class="about-section sec-white v2-grey" data-pbento>
         <div class="atmos">
           <span class="atmos-orb atmos-orb-accent" style="right: -10%; top: 0; height: 480px; width: 480px"></span>
         </div>
@@ -1161,22 +1179,22 @@
 
           <div class="pbento pbento-products" data-stagger="0.08">
             <article class="pb-card pb-tile pb-product">
-              <span class="pb-icon"><img src="/img/icons/ic3d-platforms.webp" alt="" loading="lazy" width="256" height="256" /></span>
+              <span class="pb-icon"><img src="/img/icons/glass3d-platforms.webp" alt="" loading="lazy" width="512" height="512" /></span>
               <h3>Platforms</h3>
               <p>Built to support fast, flexible access to global markets.</p>
             </article>
             <article class="pb-card pb-tile pb-product">
-              <span class="pb-icon"><img src="/img/icons/ic3d-app.webp" alt="" loading="lazy" width="256" height="256" /></span>
+              <span class="pb-icon"><img src="/img/icons/glass3d-app.webp" alt="" loading="lazy" width="512" height="512" /></span>
               <h3>STARTRADER App</h3>
               <p>Designed to keep trading and account access within easy reach.</p>
             </article>
             <article class="pb-card pb-tile pb-product">
-              <span class="pb-icon"><img src="/img/icons/ic3d-copy.webp" alt="" loading="lazy" width="256" height="256" /></span>
+              <span class="pb-icon"><img src="/img/icons/glass3d-copy.webp" alt="" loading="lazy" width="512" height="512" /></span>
               <h3>STAR Copy</h3>
               <p>Created to make following and copying trading strategies more accessible.</p>
             </article>
             <article class="pb-card pb-tile pb-product">
-              <span class="pb-icon"><img src="/img/icons/ic3d-research.webp" alt="" loading="lazy" width="256" height="256" /></span>
+              <span class="pb-icon"><img src="/img/icons/glass3d-research.webp" alt="" loading="lazy" width="512" height="512" /></span>
               <h3>Research &amp; Insights</h3>
               <p>Built to support market analysis and more informed trading decisions.</p>
             </article>
@@ -1194,77 +1212,73 @@
       </section>
 
       <!-- ───────── CLOSING CTA ───────── -->
-      <section class="cta-section">
-        <div class="shell">
-          <div class="cta-panel cta-panel-band" data-aos="fade-up">
-            <div class="cta-copy cta-copy-center">
-              <h2 class="section-title">Ready to start your chapter?</h2>
-              <a class="btn btn-primary btn-tall" href="/starlife.html">Get a Glimpse</a>
-            </div>
-          </div>
+      <section class="hcta">
+        <div class="shell hcta-row" data-aos="fade-up">
+          <h2 class="hcta-title">Ready to start your chapter?</h2>
+          <a class="hx-btn" href="/starlife.html">
+            Get a Glimpse
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="shell" data-aos="fade-up">
-        <div class="footer-top">
+    <footer class="hfoot">
+      <div class="shell">
+        <div class="hfoot-mid">
           <a href="/" aria-label="STARTRADER Careers home">
             <span class="logo" role="img" aria-label="STARTRADER Careers">
-              <img class="logo-star" src="/img/brand/star.svg" alt="" />
-              <img class="logo-word" src="/img/brand/wordmark.svg" alt="" />
-              <img class="logo-careers" src="/img/brand/careers.svg" alt="" />
+              <img class="logo-star" src="/img/brand/star-light.svg" alt="" />
+              <img class="logo-word" src="/img/brand/wordmark-light.svg" alt="" />
+              <img class="logo-careers" src="/img/brand/careers-light.svg" alt="" />
             </span>
           </a>
-          <span class="footer-rule"></span>
-          <ul class="socials">
+          <ul class="footer-nav hfoot-nav">
+            <li><a href="/">Home</a></li>
+            <li><a href="/starlife.html">StarLife</a></li>
+            <li><a href="/starscout.html">StarScout</a></li>
+            <li><a href="/starsocial.html">StarSocial</a></li>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/starblog.html">StarBlog</a></li>
+          </ul>
+        </div>
+
+        <div class="hfoot-bottom">
+          <p>©2026 STARTRADER CAREERS. All Rights Reserved.</p>
+          <a class="hfoot-privacy" href="#">Privacy &amp; policy</a>
+          <ul class="hfoot-socials">
             <li>
-              <a class="social" href="#" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social is-highlight" href="#" aria-label="LinkedIn">
+              <a href="#" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 7.5a1.94 1.94 0 11-.01-3.88 1.94 1.94 0 01.01 3.88zM8.6 20H5.28V9.25H8.6V20zM19.99 20h-3.31v-5.23c0-1.25-.02-2.85-1.74-2.85-1.74 0-2.01 1.36-2.01 2.76V20H9.62V9.25h3.18v1.47h.05c.44-.84 1.53-1.73 3.14-1.73 3.36 0 3.98 2.21 3.98 5.08V20z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="Twitter">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="social" href="#" aria-label="YouTube">
+              <a href="#" aria-label="YouTube">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.5 2.5 0 00-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.82.42A2.5 2.5 0 002.42 7.2 26.2 26.2 0 002 12a26.2 26.2 0 00.42 4.81 2.5 2.5 0 001.76 1.77C5.75 19 12 19 12 19s6.25 0 7.82-.42a2.5 2.5 0 001.76-1.77A26.2 26.2 0 0022 12a26.2 26.2 0 00-.42-4.81zM10 15V9l5.2 3-5.2 3z" /></svg>
               </a>
             </li>
             <li>
-              <a class="social" href="#" aria-label="TikTok">
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.4a4.6 4.6 0 100 9.2 4.6 4.6 0 000-9.2zm0 7.6a3 3 0 110-6 3 3 0 010 6zm4.8-7.8a1.07 1.07 0 11-2.14 0 1.07 1.07 0 012.14 0zM20 7.64c-.05-1.43-.38-2.7-1.43-3.74S16.26 2.52 14.83 2.45C13.36 2.37 8.64 2.37 7.17 2.45c-1.43.05-2.7.38-3.74 1.43S2.52 5.74 2.45 7.17c-.08 1.47-.08 6.19 0 7.66.05 1.43.38 2.7 1.43 3.74s2.31 1.38 3.74 1.45c1.47.08 6.19.08 7.66 0 1.43-.05 2.7-.38 3.74-1.43s1.38-2.31 1.45-3.74c.08-1.47.08-6.18 0-7.65zm-1.92 9.23a3.04 3.04 0 01-1.71 1.71c-1.18.47-3.99.36-5.3.36s-4.12.1-5.3-.36a3.04 3.04 0 01-1.71-1.71c-.47-1.18-.36-3.99-.36-5.3s-.1-4.12.36-5.3a3.04 3.04 0 011.71-1.71c1.18-.47 3.99-.36 5.3-.36s4.12-.1 5.3.36a3.04 3.04 0 011.71 1.71c.47 1.18.36 3.99.36 5.3s.11 4.12-.36 5.3z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.84.23-1.41 1.44-1.41h1.54V4.8c-.27-.04-1.18-.12-2.25-.12-2.23 0-3.75 1.36-3.75 3.86v2.15H8v2.9h2.92V21z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="TikTok">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2h-3v12.2a2.3 2.3 0 11-2.3-2.3c.23 0 .46.03.67.1V8.95a5.6 5.6 0 00-.67-.04 5.4 5.4 0 105.4 5.4V8.78a6.6 6.6 0 003.9 1.26V7.03A3.84 3.84 0 0116.5 4z" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.53 3h2.94l-6.42 7.34L21.6 21h-5.9l-4.63-6.05L5.78 21H2.84l6.87-7.85L2.4 3h6.05l4.18 5.53L17.53 3zm-1.03 16.2h1.63L7.6 4.7H5.85l10.65 14.5z" /></svg>
               </a>
             </li>
           </ul>
         </div>
-
-        <div class="footer-mid">
-          <ul class="footer-nav">
-            <li><a href="/">Home</a></li>
-            <li><a href="/starscout.html">StarScout</a></li>
-            <li><a href="/about.html">About Us</a></li>
-            <li><a href="/starlife.html">StarLife</a></li>
-            <li><a href="/starsocial.html">StarSocial</a></li>
-            <li><a href="/starblog.html">StarBlog</a></li>
-          </ul>
-          <a class="footer-privacy" href="#">Privacy &amp; policy</a>
-        </div>
-
-        <div class="footer-divider"></div>
-        <p class="footer-copy">©2026 STARTRADER CAREERS. All Rights Reserved.</p>
       </div>
     </footer>
   </body>

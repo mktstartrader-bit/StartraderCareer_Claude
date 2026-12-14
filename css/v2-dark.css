@@ -1,0 +1,175 @@
+/* AUTO-GENERATED dark variant of css/style.css, active inside .v2-dark sections.
+   Regenerate rather than hand-edit (see css/v2.css for hand-written patterns). */
+
+.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .sec-white,
+.sec-white.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+}
+.v2-dark .btn-white,
+.btn-white.v2-dark {
+  background: rgba(6, 10, 28, 0.9);
+  color: var(--accent);
+}
+.v2-dark .eyebrow,
+.eyebrow.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.175);
+}
+.v2-dark .tag,
+.tag.v2-dark {
+  background: rgba(255, 255, 255, 0.035);
+  color: rgba(255, 255, 255, 0.7);
+}
+.v2-dark .video-hero .eyebrow,
+.video-hero.v2-dark .eyebrow {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+.v2-dark .btn-ghost,
+.btn-ghost.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.006);
+}
+.v2-dark .btn-ghost:hover,
+.btn-ghost:hover.v2-dark {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.011);
+}
+.v2-dark .searchbar.is-focused,
+.searchbar.is-focused.v2-dark {
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.14), var(--glass-shadow);
+}
+.v2-dark .searchbar-icon,
+.searchbar-icon.v2-dark {
+  color: rgba(255, 255, 255, 0.45);
+}
+.v2-dark .searchbar.is-focused .searchbar-icon,
+.searchbar.is-focused.v2-dark .searchbar-icon {
+  color: var(--accent);
+}
+.v2-dark .searchbar input::placeholder,
+.searchbar.v2-dark input::placeholder {
+  color: rgba(255, 255, 255, 0.42);
+}
+.v2-dark .filter-panel-head svg,
+.filter-panel-head.v2-dark svg {
+  color: var(--accent);
+}
+.v2-dark .filter-clear,
+.filter-clear.v2-dark {
+  color: var(--accent);
+}
+.v2-dark .filter-group,
+.filter-group.v2-dark {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+.v2-dark .filter-group h3,
+.filter-group.v2-dark h3 {
+  color: rgba(255, 255, 255, 0.45);
+}
+.v2-dark .filter-box,
+.filter-box.v2-dark {
+  border: 1.5px solid rgba(255, 255, 255, 0.11);
+  background: rgba(255, 255, 255, 0.049);
+}
+.v2-dark .pagination button:hover:not(:disabled):not(.is-current),
+.pagination.v2-dark button:hover:not(:disabled):not(.is-current) {
+  background: rgba(255, 255, 255, 0.042);
+}
+.v2-dark .pagination .page-arrow,
+.pagination.v2-dark .page-arrow {
+  color: rgba(255, 255, 255, 0.6);
+}
+.v2-dark .pagination .page-arrow:hover:not(:disabled),
+.pagination.v2-dark .page-arrow:hover:not(:disabled) {
+  color: var(--accent);
+}
+.v2-dark .crumbs a,
+.crumbs.v2-dark a {
+  background: rgba(255, 255, 255, 0.049);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.098);
+}
+.v2-dark .crumbs a:hover,
+.crumbs.v2-dark a:hover {
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.42);
+}
+.v2-dark .crumbs .sep,
+.crumbs.v2-dark .sep {
+  color: rgba(255, 255, 255, 0.3);
+}
+.v2-dark .post-top,
+.post-top.v2-dark {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.035);
+}
+.v2-dark .post-cat svg,
+.post-cat.v2-dark svg {
+  color: rgba(255, 255, 255, 0.4);
+}
+.v2-dark .post-card:hover .post-cat svg,
+.post-card:hover.v2-dark .post-cat svg {
+  color: var(--accent);
+}
+.v2-dark .post-card:hover h3,
+.post-card:hover.v2-dark h3 {
+  color: var(--accent);
+}
+.v2-dark .post-chip,
+.post-chip.v2-dark {
+  background: rgba(6, 10, 28, 0.828);
+}
+.v2-dark .post-chip svg,
+.post-chip.v2-dark svg {
+  color: var(--accent);
+}
+.v2-dark .article-badge,
+.article-badge.v2-dark {
+  color: var(--accent);
+}
+.v2-dark .article-meta .sep,
+.article-meta.v2-dark .sep {
+  color: rgba(255, 255, 255, 0.3);
+}
+.v2-dark .share-btn,
+.share-btn.v2-dark {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.049);
+}
+.v2-dark .article-toc > p,
+.article-toc.v2-dark > p {
+  color: rgba(255, 255, 255, 0.45);
+}
+.v2-dark .article-toc nav,
+.article-toc.v2-dark nav {
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .article-toc a.is-active,
+.article-toc.v2-dark a.is-active {
+  color: var(--accent);
+}
+.v2-dark .article-tags,
+.article-tags.v2-dark {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+.v2-dark .article-tags a,
+.article-tags.v2-dark a {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.v2-dark .article-tags a:hover,
+.article-tags.v2-dark a:hover {
+  color: var(--accent);
+}
+.v2-dark .article-back,
+.article-back.v2-dark {
+  color: var(--accent);
+}
+.v2-dark .topic .filter-box,
+.topic.v2-dark .filter-box {
+  border: 1.5px solid rgba(255, 255, 255, 0.11);
+  background: rgba(255, 255, 255, 0.049);
+}
+.v2-dark .sec-tint,
+.sec-tint.v2-dark {
+  background: rgba(255, 255, 255, 0.046);
+}
